@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Product Page</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="product.css">
+
+    <!-- JS -->
+    <script src="product.js" defer></script>
+    <script src="cart.js" defer></script>
+    <script>
+        function addToCart() {
+            window.location.href = "cart.html"
+        }
+    </script>
+
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ✅ NAVBAR (same as home) -->
+    <header>
+        <nav>
+            <div class="navbar">
+                <h2>GLOWVERSE</h2>
+
+                <a href="index.html">Home</a>
+                <a href="Product.html">Product</a>
+                <a href="cart.html">cart</a>
+
+                <div class="nav-search">
+                    <input type="text" placeholder="Search" class="Search-input">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <!-- ✅ PAGE HEADING -->
+    <h1 id="result"></h1>
+
+    <!-- ✅ PRODUCTS -->
+    <div class="product-container">
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQieITFlA8EQ6EHSpkjZpa3pMzHlkdtn5BcMA&s" img title="cerave hydrating cleanse">
+            <h3>CeraVe Hydrating Cleanse</h3>
+            <p>RS : 700</p>
+            <button onclick="addToCart('Cerave Hydrating Cleanse' , 700)">Add To Cart</button>
+        </div>
+
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZd_2QHJ8A_PkkNufrjE-6xJVkzFq-mVOkGQ&s">
+            <h3>The Ordinary Niacinamide Serum</h3>
+            <p>RS: 500</p>
+            <button onclick="addToCart('The Ordinary Niacinamide Serum' , 500)">Add To Cart</button>
+        </div>
+
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ZGAY_D44KXRghBdbFnvnAUirJ9nVY7NoTA&s">
+            <h3>Neutrogena Hydro Boost Gel</h3>
+            <p>Rs:800</p>
+            <button onclick="addToCart('Neutrogena Hydro Boost Gel',800)">Add To Cart</button>
+        </div>
+
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRMMaaJB_QObDu15M-rTBMTfx3zfTTDknB9Q&s">
+            <h3>Olay Total Effects Cream</h3>
+            <p>RS:1,200</p>
+            <button onclick="addToCart('>Olay Total Effects Cream',1200)">Add To Cart</button>
+        </div>
+
+        <div class="product" data-category="skin-care">
+            <img src="https://discountstore.pk/cdn/shop/files/71a7kNnw_xL.jpg?v=1736501897">
+            <h3>Garnier Vitamin C Serum</h3>
+            <p>RS;1,400</p>
+            <button onclick="addToCart('Garnier Vitamin C Serum', 1400)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQg6SQJlcznDmI2QWwLQ2O42_P7AK3Iuk5XQ&s">
+            <h3>Simple Face Wash</h3>
+            <p>RS:1000</p>
+            <button onclick="addToCart('Simple Face Wash',1000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTian3ZXmNXR3pvzrwTjIATWKU7gETQD_M_mw&s">
+            <h3>Pixi Glow Tonic</h3>
+            <p>RS;1,600</p>
+            <button onclick="addToCart('>Pixi Glow Tonic',1600)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_PkgTBUth6mrFSw0VYAw2vbxckSPoZvU3Lg&s">
+            <h3>Bioderma Sunscreen SPF 50</h3>
+            <p>RS:700</p>
+            <button onclick="addToCart('Bioderma Sunscreen SPF 50',700)">add to card</button>
+        </div>
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn88hlIzT4k_zwiwcD9zc7pkXUl4UbK6hxjQ&s">
+            <h3>Cetaphil Moisturizing Lotion</h3>
+            <p>RS:1,200</p>
+            <button onclick="addToCart('Cetaphil Moisturizing Lotion',1200)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="skin-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuc_a2Ar1e1QQRyzASNcNN7TGTGEetPeu9Rw&s">
+            <h3>La Roche-Posay Effaclar Serum</h3>
+            <p>RS:900</p>
+            <button onclick="addToCart('La Roche-Posay Effaclar Serum',900)">Add To Cart</button>
+        </div>
+
+        <!-- HAIR CARE -->
+        <div class="product" data-category="hair-care">
+            <img src="https://www.glamzon.pk/cdn/shop/files/02-19.jpg?v=1724058713">
+            <h3>L'Oréal Shampoo</h3>
+            <p>RS:1,850</p>
+            <button onclick="addToCart('LOréal Shampoo',1850)">Add To Cart</button>
+        </div>
+
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvSfH7LRyS53NpspeOd_-lIGgWKmSB-lIq9g&s">
+            <h3>Dove Hair Conditioner</h3>
+            <p>RS:950</p>
+            <button onclick="addToCart('Dove Hair Conditioner',950)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://choicemall.pk/cdn/shop/files/petracare-pante77_grande.jpg?v=1768497042">
+            <h3>Pantene Hair Fall Control Oil</h3>
+            <p>RS:1,100</p>
+            <button onclick="addToCart('Pantene Hair Fall Control Oil',1100)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://i.pinimg.com/474x/a1/64/df/a164df4cc189f09fc82d01f7b4c1e592.jpg">
+            <h3>Tresemme Keratin Shampoo</h3>
+            <p>RS:1,600</p>
+            <button onclick="addToCart('Tresemme Keratin Shampoo',1600)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMk_x5lWT2XHcH_wYF5TzTBRAzRm4b3p9uMQ&s">
+            <h3>Head & Shoulders Anti-Dandruff Shampoo</h3>
+            <p>RS:900</p>
+            <button onclick="addToCart('Head & Shoulders Anti-Dandruff Shampoo',900)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-GwJDS2FAePP3DwvN5kGxkh4dd-MsRtiUVQ&s">
+            <h3>Sunsilk Black Shine Shampoo</h3>
+            <p>RS:850</p>
+            <button onclick="addToCart('Sunsilk Black Shine Shampoo',850)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4R2EQr0woeNbQO1hlJRUnfFX6HqqiFQfxoA&s">
+            <h3>OGX Argan Oil Shampoo</h3>
+            <p>RS:950</p>
+            <button onclick="addToCart('OGX Argan Oil Shampoo',950)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://www.colorshow.pk/cdn/shop/products/GAR-HFCM001.jpg?v=1755685411">
+            <h3>Garnier Hair Mask</h3>
+            <p>RS:1,300</p>
+            <button onclick="addToCart('Garnier Hair Mask', 1300)">Add To Cart</button>
+
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT82_YZ8PpeJ3AM1NGw9RPdK5jj8XlFalRYqQ&s">
+            <h3>Vatica Coconut Oil</h3>
+            <p>RS:700</p>
+            <button onclick="addToCart('Vatica Coconut Oil',700)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="hair-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu7xAYWI-5CpsQ0vaPeXzf84satr3nKaBx-w&s">
+            <h3>Loreal Paris Hair Mask</h3>
+            <p>RS:1,400</p>
+            <button onclick="addToCart('Loreal Paris Hair Mask',1400)">Add To Cart</button>
+        </div>
+
+        <!-- BODY CARE -->
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6DK4pSFX_hyFORgFVLXk8dApulm0lLmqXJg&s">
+            <h3>Nivea Body Lotion</h3>
+            <p>RS:900</p>
+            <button onclick="addToCart('Nivea Body Lotion',900)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcp7wDJfCo2Jb8GQ5fpZ_WM0qoJ51rXu8GBg&s">
+            <h3>Dove Body Wash</h3>
+            <P>RS: 950</p>
+            <button onclick="addToCart('Dove Body Wash',950)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2M2Av9Js-Xmv-DsldSiLjuf2q3GOBsHpJGA&s">
+            <h3>Palmolive Shower Gel</h3>
+            <p>RS:750</p>
+            <button onclick="addToCart('Palmolive Shower Gel',750)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUONvpTUAZJqtaN_ExS1mMOpJ2d38EObifEA&s">
+            <h3>The Body Shop By Butter</h3>
+            <p>RS:2,000</p>
+            <button onclick="addToCart('The Body Shop By Butter',2000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqS3BgbhmyLt8bc5I1oV3HAz6uPO9fz83ZtQ&s">
+            <h3>Lux Soap</h3>
+            <p>Rs:150</p>
+            <button onclick="addToCart('Lux Sopap')">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://static-01.daraz.pk/p/7a4e418f573ad9345338b4d747f86374.png">
+            <h3>Sr.lves Body Scrub</h3>
+            <p>Rs:1,200</p>
+            <button onclick="addToCart('Sr.lves Body Scrub',1200)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpmSe0N1cQQ6u2spq5-l5S6n57-LctAxlgfw&s">
+            <h3>Jhonson,s Baby Lotion</h3>
+            <p>Rs:600 </p>
+            <button onclick="addToCart('Jhonson,s Baby Lotion',600)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://i.ebayimg.com/images/g/klgAAOSwablkrBZm/s-l1200.jpg">
+            <h3>Aveeno Moisturizer</h3>
+            <p>Rs:2,800</p>
+            <button onclick="addToCart('Aveeno Moisturizer',2800)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img
+                src="https://glamit.pk/wp-content/uploads/2024/08/Bath-Body-Works-Fine-Fragrance-Mist-A-Thousand-Wishes-in-pakistan.jpeg">
+            <h3>Bath & Body Works Body Mist</h3>
+            <p>Rs:3000</p>
+            <button onclick="addToCart('Bath & Body Works Body Mist',3000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="body-care">
+            <img src="https://www.waterlotusbd.com/wp-content/uploads/2021/04/6.jpg">
+            <h3>Vasileline Body Oil</h3>
+            <p>Rs:600</p>
+            <button onclick="addToCart('Vasileline Body Oil',600)">Add To Cart</button>
+        </div>
+        <!-- BEAUTY TOOLS -->
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4XdbYCQ1l8IgYZh1DOI20ojWD7cJ68KGx8A&s">
+            <h3>Tweezerman tweezer</h3>
+            <p>Rs:180</p>
+            <button onclick="addToCart('Tweezerman tweezer',180)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjnSuqhf8lU8CwTXRXbizrG5VVdnee9QbZIA&s">
+            <h3>Real Technique Brush Set</h3>
+            <p>Rs:1,000 </p>
+            <button onclick="addToCart('Real Technique Brush Set',1000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUEujVv4rKOkvJExZE659FfA9Hz_eL0EUaOg&s">
+            <h3>MAC Cosmetic Foundation Brush</h3>
+            <p>Rs:2,000</p>
+            <button onclick="addToCart('MAC Cosmetic Foundation Brush',2000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl-LIhr2NH2WCetjFJBJRoxSaX2vOE0staew&s">
+            <h3>Huda Beauty Powder Puff</h3>
+            <p>Rs:400</p>
+            <button onclick="addToCart('Huda Beauty Powder Puff',400)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVdSLHop0zX7sIpEtbO1sJOya26ANMamgtOQ&s">
+            <h3>Sephora Eyelash Curler</h3>
+            <p>Rs:1,800</p>
+            <button onclick="addToCart('Sephora Eyelash Curler',1,800)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://m.media-amazon.com/images/I/81WTdZIlZpL._AC_UF350,350_QL80_.jpg">
+            <h3>EcoTools Brush Kit</h3>
+            <p>Rs:1,000</p>
+            <button onclick="addToCart('EcoTools Brush Kit',1000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://makeup4uonline.com/cdn/shop/files/IMG-7254.webp?v=1724115883&width=1080">
+            <h3>Anastasia Beverly Hills Brow Brush Set</h3>
+            <p>Rs:950</p>
+            <button onclick="addToCart('>Anastasia Beverly Hills Brow Brush Set',950)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs9_LIL7zCxzvDTfgccQ6QkMCcJQuEudNWfg&s">
+            <h3>Morphe Eyeshadow Brush Set</h3>
+            <p>Rs:500</p>
+            <button onclick="addToCart('Morphe Eyeshadow Brush Set')">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img src="https://www.kroger.com/product/images/large/front/0060933284135">
+            <h3>Elf CosmeticMakeup Sponge</h3>
+            <p>Rs:800</p>
+            <button onclick="addToCart('Elf CosmeticMakeup Sponge' ,800)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="beauty-tools">
+            <img
+                src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvUHUzajzK8nKSoosY7L5GnISC2fp-F86JpOgmTxrKteDvHGY0YVf7aUJqFod-3xHkWiRrZUP0RBCYFgMWzd7A3XKlz22a9DKctPg7Jt9HLsCsf0ar8BCy1ENE2VNVLmxDAAMCv3dQ6NE/s1600/DSC_0022.jpg">
+            <h3>Wet n Wild Brush</h3>
+            <p>Rs:750</p>
+            <button onclick="addToCart">Add To Cart</button>
+        </div>
+        <!-- ORGAINIC PRODUCT -->
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaDphnqIWF4AK6b26hIu0vyem2ZUQb9fD6fA&s">
+            <h3>Mamaearth Face Wash</h3>
+            <p>Rs:1,200</p>
+            <button onclick="addToCart('Mamaearth Face Wash',1200)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Z4bMoBohX4dgdgaT2pv4cSmYdDrF-9Lx6A&s">
+            <h3>WOW Skin Science Aleo Vera gel</h3>
+            <p>Rs:900</p>
+            <button onclick="addToCart('WOW Skin Science Aleo Vera gel',900)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl95v2hHY3nzs9dIDuUsNgsoTwmJEzR-SUEw&s">
+            <h3>Himaliya Neem Face Wash</h3>
+            <p>Rs:500</p>
+            <button onclick="addToCart('Himaliya Neem Face Wash',500)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZdbpPxpWTfYZdfCwJtvYrNcftabUXwKLq4g&s">
+            <h3>Biotique Herbal Cream</h3>
+            <p>Rs:850</p>
+            <button onclick="addToCart('Biotique Herbal Cream',850)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img
+                src="https://botanichearth.com/cdn/shop/files/TeaTree_bodywash_listingimages_01_9df12262-f123-4987-b444-00887d3b336f.webp?v=1764942633&width=720">
+            <h3>The Body Soap Tea tree oil</h3>
+            <p>Rs:2,000</p>
+            <button onclick="addToCart('The Body Soap Tea tree oil',2000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPeAZ7DlTldonHaFhRWlyu3LiO6aZm98VcZw&s">
+            <h3>Khadi Herbal Shampoo</h3>
+            <p>Rs:700</p>
+            <button onclick="addToCart('Khadi Herbal Shampoo<',700)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img
+                src="https://plumgoodness.com/cdn/shop/files/WBG-1_d55e01df-16bd-4c57-a54c-0655c25e9c0f.jpg?v=1776771394&width=1100">
+            <h3>Plum Green Tea Toner</h3>
+            <p>Rs:2,000</p>
+            <button onclick="addToCart('Plum Green Tea Toner', 2000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzvzdEDPoz-jGljyBuS9V9Lqzfd9kL2nWEog&s">
+            <h3>Forest Essentials Face Cream </h3>
+            <p>Rs:800</p>
+            <button onclick="addToCart('>Forest Essentials Face Cream',800)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdjWhwI2qwWOE1A3M4bg_2HOTd-L6Ssojt_Q&s">
+            <h3>Herbivore Botanicals Facial Oil</h3>
+            <p>Rs:3,000</p>
+            <button onclick="addToCart('Herbivore Botanicals Facial Oil',3000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="organic-products">
+            <img
+                src="https://www.thegoodtrade.com/wp-content/uploads/2023/06/organic-vitamin-c-one-love-organics-edited.jpg">
+            <h3>One Love Botanicals Organic Serum </h3>
+            <p>Rs:2,600</p>
+            <button onclick="addToCart('One Love Botanicals Organic Serum',2600)">Add To Cart</button>
+        </div>
+        <!--MAKEUP PRODUCT -->
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGsidhEjiFezYYQDYaITqY7AK-Cg3mjk58dg&s">
+            <h3>Maybelline Foundation</h3>
+            <p>Rs:1,100</p>
+            <button onclick="addToCart('Maybelline Foundation',1100)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2021/2/RG/RB/RZ/105726990/5156q-myj9l-500x500.jpg">
+            <h3>Huda Beauty Eyeshadow Palette</h3>
+            <p>Rs:950</p>
+            <button onclick="addToCart('Huda Beauty Eyeshadow Palette',950)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img
+                src="https://www.maccosmetics.co.uk/media/export/cms/collections/macximal/macximal-pdp-4scross-4-dt.jpg">
+            <h3>MAC Cosmetics Lipstick</h3>
+            <p>Rs:260</p>
+            <button onclick="addToCart('MAC Cosmetics Lipstick',260)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9Ei7QOmq6Y8optJofM0Mu19K7XphksG_Uw&s">
+            <h3>L'Oréal Mascara</h3>
+            <p>Rs:300</p>
+            <button onclick="addToCart('LOréal Mascara',300)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeXORYy2o0GoV9E2lIPGmVsYwzXkC2Jp3jOg&s">
+            <h3>NYX Concealer</h3>
+            <p>Rs:1,700</p>
+            <button onclick="addToCart('NYX Concealer',17000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1wwTb-sRWtm71QVqCftZ6PbTjBAyPHTyRlA&s">
+            <h3>Revlon Compact Powder</h3>
+            <p>Rs:800</p>
+            <button onclick="addToCart('>Revlon Compact Powder',800)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFEWu-ZvL-NgWYss1kxI3_O7VM7T_MTV7lxw&s">
+            <h3>Elf Cosmetics Blush</h3>
+            <p>Rs:1,500</p>
+            <button onclick="addToCart('>Elf Cosmetics Blush' , 1500)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img
+                src="https://assets.teenvogue.com/photos/587647628c4a48996a937bea/4:3/w_1080,h_810,c_limit/too%20faced.png">
+            <h3>Too Faced Highlighter</h3>
+            <p>Rs: 1,200</p>
+            <button onclick="addToCart('Too Faced Highlighter',1200)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Qwb_jy_4JLQRvJJiXzwb7Fpv0YTKF2dNvw&s">
+            <h3>NARS Bronzer</h3>
+            <p>Rs:4,000</p>
+            <button onclick="addToCart('NARS Bronzer',4000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="makeup-products">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWafbzmVMOnNvKHlQhJGZg3VCmpJqLYYVewQ&s">
+            <h3>Charlotte Tilbury Setting Spray</h3>
+            <p>RS: 2,000</p>
+            <button onclick="addToCart('Charlotte Tilbury Setting Spray',20000)">Add To Cart</button>
+        </div>
+        <!-- PERFUMES -->
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUKDeOcJ3XrTiGFjFiE21mZ6NPV-DgW_Qxvg&s">
+            <h3>Chanel No.5</h3>
+            <p>Rs:18,000</p>
+            <button onclick="addToCart('Chanel No.5',18000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYrIhiDLFU9kI7DtraRcAHJiz3X8Fu4BYWpQ&s">
+            <h3>Dior Sauvage</h3>
+            <p>Rs:10,000</p>
+            <button onclick="addToCart('Dior Sauvage',10000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKuY8gxLyqo_ozsMbkb8XA3pYA_DDzDgj0PQ&s">
+            <h3>Gucci Bloom</h3>
+            <p>Rs:17,000</p>
+            <button onclick="addToCart('>Gucci Bloom',17000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5UDKcUmSuFIZlPvAMEwfRI1rQ26QkAoomg&s">
+            <h3>Versace Bright Crystal</h3>
+            <p>RS:14,000</p>
+            <button onclick="addToCart('Versace Bright Crystal',14000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiC6YVqlDDAXxRUC0VoU1B54dyf-SODr6PbA&s">
+            <h3>Calvin Klein CK One</h3>
+            <p>RS:9,000</p>
+            <button onclick="addToCart('Calvin Klein CK One',9000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img
+                src="https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-us-Library/default/dw94568230/pdp/images/109YSL/Libre-EDP-Bottle.jpg?sw=640&sh=840&sm=cut&q=85">
+            <h3> Yves Saint Laurent Libre</h3>
+            <p>RS:17,500</p>
+            <button onclick="addToCart('Yves Saint Laurent Libre',17,500)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS0aXOnE9Re58w9MNgJuNJPoV3G3fZIhbJ4g&s">
+            <h3>Amani Si</h3>
+            <p>RS:10,000</p>
+            <button onclick="addToCart('Anami Si',10000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWTZRNo0-I29FxAFcFI8jD6md7__O6uKSZyg&s">
+            <h3>Burberry Her</h3>
+            <p>RS:15,000</p>
+            <button onclick="addToCart('Burberry Her',15000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWuRTWQOuK3jWd5cijMVCRq5HKzKGDyk8T3A&s">
+            <h3>Zara Red Vanilla</h3>
+            <p> RS:10,000</p>
+            <button onclick="addToCart('Zara Red Vanilla',10000)">Add To Cart</button>
+        </div>
+        <div class="product" data-category="perfumes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9X7lZdczRH114Fjjyb3j9H_7mpxGIV3_WBg&s">
+            <h3>J. J. Fragrance </h3>
+            <p>RS:12,000</p>
+            <button onclick="addToCart('J. J. Fragrance',12000)">Add To Cart</button>
+        </div>
+    </div>
+
+    <!-- ✅ FOOTER (same as home) -->
+    <!-- FOOTER HTML -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- About -->
+            <div class="footer-box">
+                <h2>GlowVerse</h2>
+                <p>
+                    Your smart beauty platform for skincare, haircare, makeup,
+                    perfumes, organic products & beauty guidance.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Product.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+
+                </ul>
+            </div>
+
+            <!-- Categories -->
+            <div class="footer-box">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Skin Care</a></li>
+                    <li><a href="#">Hair Care</a></li>
+                    <li><a href="#">Makeup</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>Email: glowverse@gmail.com</p>
+                <p>Phone: +92 300 0000000</p>
+                <p>Pakistan</p>
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>© 2026 GlowVerse | All Rights Reserved</p>
+        </div>
+    </footer>
+    <script src="product.js"></script>
+
+    </footer>
+</body>
+
+</html>

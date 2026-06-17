@@ -1,0 +1,237 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20230413/pngtree-makeup-skin-care-products-cosmetics-beauty-photography-advertising-background-image_2218552.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* DARK OVERLAY */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+/* ================= NAVBAR (UNCHANGED) ================= */
+.navbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: hsl(295, 82%, 13%);
+  flex-wrap: wrap;
+}
+
+.navbar h2 {
+  color: white;
+  font-family: cursive;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: orange;
+}
+
+.nav-search {
+  display: flex;
+  width: 400px;
+  height: 40px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.Search-input {
+  flex: 1;
+  padding-left: 10px;
+  color: black;
+}
+
+/* CART */
+.cart-container {
+  position: relative;
+}
+
+#cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 50%;
+}
+
+/* ICON */
+.icon {
+  color: white;
+}
+
+/* HEADING */
+#result {
+  text-align: center;
+  margin: 20px;
+  color: #ff4d6d;
+  text-transform: capitalize;
+}
+
+/* ================= PRODUCTS (IMPROVED ONLY THIS PART) ================= */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+.product {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.product:hover {
+  transform: translateY(-8px);
+  transform:translateY(-10px);
+
+    box-shadow:0 10px 25px rgb(252, 108, 132);
+
+
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.product h3 {
+  margin: 8px 0;
+}
+
+.product p {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* BUTTON (FIXED DUPLICATE ISSUE) */
+.product button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff1493, #ff66b2);
+  color: white;
+  transition: 0.3s;
+}
+
+.product button:hover {
+  transform: scale(1.05);
+}
+
+/* ================= FOOTER (UNCHANGED) ================= */
+.footer {
+  background: #111;
+  color: #fff;
+  margin-top: 60px;
+  padding: 40px 20px 10px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-box h2,
+.footer-box h3 {
+  color: #ff69b4;
+  margin-bottom: 15px;
+}
+
+.footer-box p {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li {
+  margin-bottom: 8px;
+}
+
+.footer-box ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: #ff69b4;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  color: #aaa;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .nav-search {
+    width: 80%;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .nav-search {
+    width: 90%;
+  }
+
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .product img {
+    height: 150px;
+  }
+}

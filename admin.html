@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <h1>Admin Orders 👨‍💼</h1>
+
+    <div id="orders"></div>
+
+    <script>
+        let pass = prompt("Admin Password:");
+
+if (pass !== "my page") {
+    alert("Access Denied ❌");
+    window.location.href = "index.html";
+}
+
+let orders = JSON.parse(localStorage.getItem("orders")) || [];
+let container = document.getElementById("orders");
+
+console.log("ORDERS IN ADMIN:", orders);
+
+if (orders.length === 0) {
+    container.innerHTML = "<p>No orders yet</p>";
+}
+
+orders.forEach(order => {
+
+    let div = document.createElement("div");
+
+    div.innerHTML = `
+        <h3>Order ID: ${order.id}</h3>
+        <p>Date: ${order.date}</p>
+
+        <h4>🚚 Shipping Info</h4>
+        <p>Name: ${order.shipping?.name || "N/A"}</p>
+        <p>Phone: ${order.shipping?.phone || "N/A"}</p>
+        <p>Address: ${order.shipping?.address || "N/A"}</p>
+
+        <hr>
+    `;
+
+    order.items.forEach(item => {
+        div.innerHTML += `
+            <p>${item.productName} - Rs ${item.productPrice}</p>
+        `;
+    });
+
+    container.appendChild(div);
+});
+    </script>
+
+</body>
+
+</html>

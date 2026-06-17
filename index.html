@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title> home page </title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="navbar">
+
+        <h2>GLOWVERS</h2>
+        <a href="index.html">Home</a>
+        <a href="Product.html">Product</a>
+        <a href="cart.html">cart</a>
+        <div class="nav-search">
+          <input type="text" placeholder="Search" class="Search-input">
+
+          <!-- 👇 Login button -->
+          <button class="op" onclick="adminLogin()">Admin Login 👨‍💼</button>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="main">
+      <h1>GLOVERSE</h1>
+      <h2>Where Beauty Meets</h2>
+      <h3>Self-Care And Confidence</h3>
+    </div>
+  </main>
+  <div class="features">
+    <div class="feature-box">
+      <i class="fa-solid fa-leaf"></i>
+      <h4>Natural Ingredients</h4>
+      <p>Safe & effective</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>Dermatologist Tested</h4>
+      <p>For all skin types</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fa-solid fa-disease"></i>
+      <h4>Cruelty Free</h4>
+      <p>Not tested on animals</p>
+    </div>
+  </div>
+  <h1 class="h1">FEATURED PRODUCTS</h1>
+
+  <section class="product-container">
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDbUN9mAmGmcdngK_WHV-2b0rauLva3jKh1w&s"
+        alt="Product">
+      <h3>skin care</h3>
+      <button onclick="goToProducts('skin-care')">Explore Now</button>
+
+    </div>
+    <div class="product-card">
+      <img src="https://cdn.pixabay.com/photo/2019/10/11/12/19/hair-care-4541744_1280.jpg" alt="Product">
+      <h3>hair care</h3>
+      <button onclick="goToProducts('hair-care')">Explore Now</button>
+    </div>
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxtg09uFjIcLD9e0o-kP4uDmZuZMoRpuW6ZQ&s"
+        alt="Product">
+      <h3>body care</h3>
+      <button onclick="goToProducts('body-care')">Explore Now</button>
+    </div>
+    <div class="product-card">
+      <img
+        src="https://img.freepik.com/premium-photo/professional-hairdresser-tools-table_392895-93506.jpg?semt=ais_hybrid&w=740&q=80"
+        alt="Product">
+      <h3>beauty tools</h3>
+      <button onclick="goToProducts('beauty-tools')">Explore Now</button>
+    </div>
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ecY7pLBEMGtQFVTYFoBEoarmPWfhcoXaKg&s"
+        alt="Product">
+      <h3>ogainic products</h3>
+      <button onclick="goToProducts('organic-products')">Explore Now</button>
+    </div>
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLfZbdLIYu6a57W8xYChY132vgPTmRXrq5rw&s"
+        alt="Product">
+      <h3>make up prducts</h3>
+      <button onclick="goToProducts('makeup-products')">Explore Now</button>
+    </div>
+    <div class="product-card">
+      <img src="https://aromaconcepts.pk/cdn/shop/products/ffff.jpg?v=1747205872&width=533" alt="Product">
+      <h3>perfumes</h3>
+      <button onclick="goToProducts('perfumes')">Explore Now</button>
+    </div>
+  </section>
+  <!-- FOOTER HTML -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- About -->
+      <div class="footer-box">
+        <h2>GlowVerse</h2>
+        <p>
+          Your smart beauty platform for skincare, haircare, makeup,
+          perfumes, organic products & beauty guidance.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Product.html">Products</a></li>
+          <li><a href="cart.html">Cart</a>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="footer-box">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="#">Skin Care</a></li>
+          <li><a href="#">Hair Care</a></li>
+          <li><a href="#">Makeup</a></li>
+          <li><a href="#">Perfumes</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>Email: glowverse@gmail.com</p>
+        <p>Phone: +92 300 0000000</p>
+        <p>Pakistan</p>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>© 2026 GlowVerse | All Rights Reserved</p>
+    </div>
+  </footer>
+  <script src="script.js" defer ></script>
+
+</body>
+
+</html>

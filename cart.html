@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Cart Page</title>
+  <link rel="stylesheet" href="cart.css">
+  <script src="cart.js" defer></script>
+
+
+  <script>
+    function addToCart() {
+      window.location.href = "cart.html"
+    }
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="navbar">
+
+        <h2>GLOWVERS</h2>
+        <a href="index.html">Home</a>
+        <a href="Product.html">Product</a>
+        <a href="cart.html">cart</a>
+        <div class="nav-search">
+          <input type="text" placeholder="Search" class="Search-input">
+        </div>
+      </div>
+    </nav>
+    <h2 class="ip">🛒 Your Cart</h2>
+  </header>
+
+  <div class="container">
+
+    <!-- Cart Items -->
+    <div id="cart-items"></div>
+
+    <!-- Total -->
+    <h3 id="total"></h3>
+
+    <!-- Checkout Form -->
+    <div class="checkout">
+      <h2>Shipping Information</h2>
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="address" placeholder="Your Address" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="city" id="city" placeholder="city" required>
+      <input type="text" id="code" placeholder="Zip Code" required>
+
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+    <div class="payment">
+      <h1>Payment Method</h1>
+      <h3>credit/debit card</h3>
+      <input type="text" id="card" placeholder="Card Number" required><br><br>
+      <input type="text" id="mm" placeholder="MM / YY" required>
+      <input type="text" id="cv" placeholder="CVC" required><br><br>
+      <input type="radio" class="chose" name="pay">Pay Portal <br>
+      <input type="radio" class="chose" name="pay">Cash On Delivery
+    </div>
+
+  </div>
+  <!-- FOOTER HTML -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-box">
+      <h2>GlowVerse</h2>
+      <p>
+        Your smart beauty platform for skincare, haircare, makeup,
+        perfumes, organic products & beauty guidance.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Product.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+
+    <!-- Categories -->
+    <div class="footer-box">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Skin Care</a></li>
+        <li><a href="#">Hair Care</a></li>
+        <li><a href="#">Makeup</a></li>
+        <li><a href="#">Perfumes</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: glowverse@gmail.com</p>
+      <p>Phone: +92 300 0000000</p>
+      <p>Pakistan</p>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 GlowVerse | All Rights Reserved</p>
+  </div>
+</footer>
+
+  <script src="cart.js"></script>
+
+</body>
+
+</html>
